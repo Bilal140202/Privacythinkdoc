@@ -1,46 +1,25 @@
-﻿<div align="center">
-  <img src="https://via.placeholder.com/1200x300/e67e22/ffffff?text=Privacythinkdoc+-+Documentation+%26+Viewer" alt="Privacythinkdoc Banner" width="100%" />
-  <br />
-  <h1>📚 Privacythinkdoc</h1>
-  <p><strong>Comprehensive Documentation and Secure Document Viewing Components for Privacythink</strong></p>
+# PrivacyThink site
 
-  <p>
-    <img src="https://img.shields.io/badge/Framework-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react" alt="React & Vite" />
-    <img src="https://img.shields.io/badge/Type-Documentation%20%26%20Components-black?style=for-the-badge" alt="Type" />
-    <img src="https://img.shields.io/badge/Privacy-Local%20First-brightgreen?style=for-the-badge" alt="Privacy" />
-    <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
-  </p>
-</div>
+The marketing and documentation site for PrivacyThink, a local document AI app. Built with React + Vite + Convex, with email-code auth.
 
----
+## What is in it
 
-## 🌟 Overview
-**Privacythinkdoc** serves as the central documentation hub and component library for the Privacythink ecosystem. Built with React and Vite, it provides not only comprehensive guides and architectural insights but also specialized, secure document rendering modules (like \ly-toolbar-readonly.tsx\) that are utilized within the main application.
+- Pages: `Landing`, `Features`, `Privacy`, `Contact`, `Auth`, plus a `NotFound`.
+- Convex backend for auth and users (`src/convex/`): the standard Convex Auth tables, email one-time codes and a users table.
+- UI: shadcn/Radix components, a `LogoDropdown` for navigation.
+- Docs in the repo: `GETTING_STARTED.md`, `DEPLOYMENT.md`, `integrations.md`.
+- `netlify.toml` for a static deploy.
 
-## 🚀 Key Features
-- 📖 **Comprehensive Guides:** Detailed documentation for deploying, integrating, and extending Privacythink.
-- 🧩 **Secure Components:** Independent, highly secure React components for document viewing.
-- ⚡ **Vite Optimized:** Blazing fast development server and highly optimized production builds.
-- 🎨 **Consistent UI:** Aligned with the Privacythink "Dark/Light" aesthetic using Tailwind CSS.
-- 🛡️ **Offline Ready:** Designed to be served locally alongside the main desktop application.
+## Run it
 
-## 🛠️ Technology Stack
-- **Frontend:** React 18+, TypeScript.
-- **Build Tool:** Vite.
-- **Styling:** Tailwind CSS.
-- **Deployment:** Configured for Netlify/Static hosting.
+```bash
+npm install
+npx convex dev        # creates the Convex deployment and generates src/convex/_generated
+npm run dev
+```
 
-## 📦 Getting Started
-`ash
-# Clone the repository
-git clone https://github.com/Bilal140202/Privacythinkdoc.git
+## What it does not do
 
-# Install dependencies
-pnpm install
-
-# Start the development server
-pnpm dev
-`
-
-## 📜 License
-This project is licensed under the MIT License.
+- It is the site, not the app. The document engine lives in [Prvdoc](https://github.com/Bilal140202/Prvdoc) (browser build) and `privacy-think` / `privacythink-built` (desktop).
+- No CMS: copy is in the components.
+- No tests.
